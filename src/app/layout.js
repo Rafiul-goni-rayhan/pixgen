@@ -24,7 +24,7 @@ export default function RootLayout({ children }) {
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      {/* prottekta page e layout er component dekhabe  */}
+      {/* prottektapage e layout er component dekhabe  */}
       <body>
         <Navbar></Navbar>
         {children}
