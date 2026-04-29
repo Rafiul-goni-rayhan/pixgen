@@ -1,17 +1,14 @@
-import { Geist, Geist_Mono } from "next/font/google";
+import { Outfit } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+const OutfitFont = Outfit({
   subsets: ["latin"],
 });
+// english alph(latin), greek, arabic, bengali
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
+
 
 export const metadata = {
   title: "Create Next App",
@@ -22,20 +19,17 @@ export default function RootLayout({ children }) {
   return (
     <html
       lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      className={`${OutfitFont.className}  h-full antialiased`}
     >
-      {/* prottektapage e layout er component dekhabe  */}
       <body>
-        <Navbar></Navbar>
-        {children}
-        <Footer></Footer>
+        <Navbar/>
+        <main className="max-w-7xl mx-auto">{children} </main>
+        <Footer/>
+
       </body>
     </html>
   );
 }
-
-
-
 
 // echo "# pixgen" >> README.md
 // git init
